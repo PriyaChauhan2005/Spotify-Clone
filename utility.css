@@ -31,3 +31,29 @@
 .p-1{
     padding: 10px;
 }
+
+/* ===== Spotify-style Scrollbar ===== */
+
+/* Chrome, Edge, Safari */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;   /* invisible track */
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: #5a5a5a; /* Spotify gray */
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: #b3b3b3; /* brighter on hover */
+}
+
+/* Firefox */
+* {
+    scrollbar-width: thin;
+    scrollbar-color: #5a5a5a transparent;
+}

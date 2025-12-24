@@ -6,7 +6,7 @@
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="utility.css" />
 
-    <title>Document</title>
+    <title>Spotify - Web Player: Music for everyone</title>
   </head>
   <body>
     <div class="container flex bg-black">
@@ -16,9 +16,9 @@
             <img class="invert" src="logo.svg" alt="logo" />Spotify
           </div>
           <ul>
-            <li><img class="invert" src="images/home.svg" alt="home" />Home</li>
+            <li><img class="invert" src="svgs/home.svg" alt="home" />Home</li>
             <li>
-              <img class="invert" src="images/search.svg" alt="search" />Search
+              <img class="invert" src="svgs/search.svg" alt="search" />Search
             </li>
           </ul>
         </div>
@@ -86,8 +86,8 @@
           </div>
 
           <div class="buttons">
-            <button>Sign up</button>
-            <button>Login</button>
+            <button class="signupbtn">Sign up</button>
+            <button class="loginbtn">Log in</button>
           </div>
         </div>
 
@@ -128,7 +128,6 @@
             </div>
 
             <div class="card">
-
               <div class="play">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -159,6 +158,15 @@
               <h2>Gehra Hua</h2>
               <p>Arijit Singh</p>
             </div>
+          </div>
+          <div class="playbar">
+            <div class="songinfo"></div>
+            <div class="songbuttons">
+              <img src="svgs/previous.svg" alt="" />
+              <img src="svgs/play.svg" alt="" />
+              <img src="svgs/next.svg" alt="" />
+            </div>
+            <div class="songtime"></div>
           </div>
         </div>
       </div>

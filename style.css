@@ -23,6 +23,7 @@ body {
 .right {
   width: 75vw;
   margin: 16px 0px;
+  position:relative;
 }
 
 .home ul li {
@@ -41,7 +42,7 @@ body {
   position: absolute;
   bottom: 0;
   flex-wrap: wrap;
-  padding: 10px;
+  padding: 10px 0;
 }
 
 .library {
@@ -62,42 +63,37 @@ nav svg {
   display: flex;
   justify-content: space-between;
   background-color: rgb(22, 22, 22);
+  height: 80px;
 }
 
 .header > * {
   padding: 20px;
-  
 }
 
 .trending {
   padding: 16px;
 }
 
-.cardContainer{
-    margin: 30px;
-    display: flex;
-    gap: 10px;
-    flex-wrap: wrap;
+.cardContainer {
+  margin: 30px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  max-height: 70vh;
+  overflow-y: scroll;
 }
 
-
-
-.card{
-    width: 150px;
-    padding: 10px;
-    background-color: rgb(50, 48, 48);
-    border-radius: 5px;
-    position: relative;
-   
+.card {
+  width: 150px;
+  padding: 10px;
+  background-color: rgb(50, 48, 48);
+  border-radius: 5px;
+  position: relative;
 }
-.card img{
-   
-    width: 100%;
-    object-fit:contain;
-    
-    
+.card img {
+  width: 100%;
+  object-fit: contain;
 }
-
 
 .play {
   position: absolute;
@@ -111,3 +107,54 @@ nav svg {
   opacity: 1;
   bottom: 80px;
 }
+
+
+.buttons > *{
+  margin: 0px 12px;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+
+.signupbtn{
+  background-color:  rgb(22, 22, 22);
+  color: gray;
+  font-weight: bold;
+}
+.signupbtn:hover{
+  font-size:17px ;
+  color:white;
+  cursor: pointer;
+}
+
+.loginbtn{
+  background-color: white;
+  color: black;
+  padding:10px;
+  width: 90px;
+  cursor: pointer;
+  
+}
+
+.loginbtn:hover{
+  background-color: white;
+  color: black;
+  font-size:18px ;
+  font-weight: bold;
+  cursor: pointer;
+  
+}
+
+.playbar{
+  position: absolute;
+  bottom:0;
+  background-color: blue;
+  width:100%;
+  padding: 12px;
+  display: flex;
+  justify-content: center;
+  gap:10px;
+}
+
+.songs
